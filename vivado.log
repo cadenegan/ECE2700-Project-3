@@ -1,0 +1,33 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 13-oct-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec  3 13:21:01 2026
+# Process ID         : 15640
+# Current directory  : C:/Users/caden/School/ECE 2700/ECE2700 Project 3
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent10080 C:\Users\caden\School\ECE 2700\ECE2700 Project 3\ECE2700 Project 3.xpr
+# Log file           : C:/Users/caden/School/ECE 2700/ECE2700 Project 3/vivado.log
+# Journal file       : C:/Users/caden/School/ECE 2700/ECE2700 Project 3\vivado.jou
+# Running On         : CadensX1
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz
+# CPU Frequency      : 2304 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16885 MB
+# Swap memory        : 2281 MB
+# Total Virtual      : 19166 MB
+# Available Virtual  : 12635 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.xpr}
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:31 ; elapsed = 00:00:20 . Memory (MB): peak = 1706.445 ; gain = 320.648

@@ -106,23 +106,29 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/Mem_Interface.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/Addr_Unit.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../ECE2700-Project-2/ECE2700 Project 2.srcs/sources_1/new/Addr_Unit.vhd"/>
+          <Attr Name="ImportTime" Val="1796243695"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/Addr_Unit.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/Mem_Interface.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../ECE2700-Project-2/ECE2700 Project 2.srcs/sources_1/new/Mem_Interface.vhd"/>
+          <Attr Name="ImportTime" Val="1796243695"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/Acc_Reg.vhd">
+      <File Path="$PSRCDIR/sources_1/imports/new/Acc_Reg.vhd">
         <FileInfo>
           <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="ImportPath" Val="$PPRDIR/../ECE2700-Project-2/ECE2700 Project 2.srcs/sources_1/new/Acc_Reg.vhd"/>
+          <Attr Name="ImportTime" Val="1796243695"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
