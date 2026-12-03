@@ -14,6 +14,5 @@ begin
     -- the project requirements has read and write being asserted low
     -- but the test bench has them asserted high, so we assert them high
     databus <= acc_in when (write = '1' and read = '0') else "ZZZZZZZZ";
-    -- internal bus reads databus when read is 1 and write is 0
     internal_bus <= databus;
 end Behavioral;

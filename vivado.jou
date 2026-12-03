@@ -23,3 +23,11 @@
 #-----------------------------------------------------------
 start_gui
 open_project {C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.xpr}
+update_compile_order -fileset sources_1
+remove_files  {{C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.srcs/sources_1/new/Acc_Reg.vhd}}
+remove_files  {{C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.srcs/sources_1/new/Mem_Interface.vhd}}
+file delete -force {C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.srcs/sources_1/new/Mem_Interface.vhd}
+remove_files  {{C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.srcs/sources_1/new/Addr_Unit.vhd}}
+file delete -force {C:/Users/caden/School/ECE 2700/ECE2700 Project 3/ECE2700 Project 3.srcs/sources_1/new/Addr_Unit.vhd}
+import_files -norecurse {{C:/Users/caden/School/ECE 2700/ECE2700-Project-2/ECE2700 Project 2.srcs/sources_1/new/Addr_Unit.vhd} {C:/Users/caden/School/ECE 2700/ECE2700-Project-2/ECE2700 Project 2.srcs/sources_1/new/Mem_Interface.vhd} {C:/Users/caden/School/ECE 2700/ECE2700-Project-2/ECE2700 Project 2.srcs/sources_1/new/Acc_Reg.vhd}}
+update_compile_order -fileset sources_1
