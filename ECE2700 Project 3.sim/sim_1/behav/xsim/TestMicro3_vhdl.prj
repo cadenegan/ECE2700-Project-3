@@ -1,0 +1,13 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../ECE2700 Project 3.srcs/sources_1/new/ALU.vhd" \
+"../../../../ECE2700 Project 3.srcs/sources_1/imports/new/Acc_Reg.vhd" \
+"../../../../ECE2700 Project 3.srcs/sources_1/new/Adder_8b.vhd" \
+"../../../../ECE2700 Project 3.srcs/sources_1/imports/new/Addr_Unit.vhd" \
+"../../../../ECE2700 Project 3.srcs/sources_1/new/Controller.vhd" \
+"../../../../ECE2700 Project 3.srcs/sources_1/imports/new/Mem_Interface.vhd" \
+"../../../../ECE2700 Project 3.srcs/sources_1/new/micro3.vhd" \
+"../../../../ECE2700 Project 3.srcs/sim_1/imports/Downloads/TestMicro3.vhd" \
+
+# Do not sort compile order
+nosort
